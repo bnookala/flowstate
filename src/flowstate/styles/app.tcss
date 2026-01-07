@@ -1,0 +1,25 @@
+/* Flowstate TUI Application Styles */
+
+Screen {
+    layout: grid;
+    grid-size: 2 2;
+    grid-columns: 1fr 4fr;
+    grid-rows: 1fr auto;
+}
+
+UsersPanel {
+    row-span: 1;
+    column-span: 1;
+}
+
+MessagesPanel {
+    row-span: 1;
+    column-span: 1;
+}
+
+InputBox {
+    row-span: 1;
+    column-span: 2;
+    height: auto;
+    min-height: 3;
+}
